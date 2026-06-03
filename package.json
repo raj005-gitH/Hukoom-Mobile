@@ -1,0 +1,13 @@
+{
+  "name": "hukoom-mvp",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "backend",
+    "mobile"
+  ],
+  "scripts": {
+    "backend": "npm run dev --workspace backend",
+    "mobile": "npm start --workspace mobile"
+  }
+}
