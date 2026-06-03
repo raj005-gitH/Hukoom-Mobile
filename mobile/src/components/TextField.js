@@ -17,26 +17,31 @@ const TextField = ({ label, error, multiline, ...props }) => (
 
 const styles = StyleSheet.create({
   container: {
-    gap: 8
+    gap: 9
   },
   label: {
     color: colors.text,
     fontSize: 14,
-    fontWeight: '700'
+    fontWeight: '800'
   },
   input: {
-    minHeight: 48,
+    minHeight: 54,
     borderWidth: 1,
     borderColor: colors.border,
-    borderRadius: 8,
+    borderRadius: 14,
     backgroundColor: colors.surface,
     color: colors.text,
     fontSize: 16,
-    paddingHorizontal: 14
+    paddingHorizontal: 16,
+    shadowColor: colors.shadow,
+    shadowOffset: { width: 0, height: 6 },
+    shadowOpacity: 0.04,
+    shadowRadius: 12,
+    elevation: 1
   },
   multiline: {
-    minHeight: 104,
-    paddingTop: 12
+    minHeight: 122,
+    paddingTop: 14
   },
   inputError: {
     borderColor: colors.danger

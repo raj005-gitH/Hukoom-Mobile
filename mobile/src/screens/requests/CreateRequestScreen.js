@@ -38,6 +38,10 @@ const CreateRequestScreen = ({ navigation }) => {
   return (
     <Screen>
       <View style={styles.header}>
+        <View style={styles.headerMark}>
+          <Text style={styles.headerMarkText}>+</Text>
+        </View>
+        <Text style={styles.eyebrow}>New booking</Text>
         <Text style={styles.title}>Create service request</Text>
         <Text style={styles.subtitle}>Describe the job clearly so the right hero can accept it.</Text>
       </View>
@@ -76,19 +80,61 @@ const CreateRequestScreen = ({ navigation }) => {
 
 const styles = StyleSheet.create({
   header: {
-    gap: 8
+    alignItems: 'center',
+    paddingHorizontal: 18,
+    paddingVertical: 16,
+    borderRadius: 22,
+    backgroundColor: colors.navy,
+    gap: 7,
+    shadowColor: colors.shadow,
+    shadowOffset: { width: 0, height: 10 },
+    shadowOpacity: 0.12,
+    shadowRadius: 18,
+    elevation: 4
+  },
+  headerMark: {
+    width: 38,
+    height: 38,
+    borderRadius: 14,
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: colors.surface
+  },
+  headerMarkText: {
+    color: colors.primary,
+    fontSize: 22,
+    fontWeight: '900'
+  },
+  eyebrow: {
+    color: colors.backgroundAlt,
+    fontSize: 11,
+    fontWeight: '900',
+    textTransform: 'uppercase',
+    letterSpacing: 0
   },
   title: {
-    color: colors.text,
-    fontSize: 28,
-    fontWeight: '800'
+    color: colors.surface,
+    fontSize: 24,
+    lineHeight: 30,
+    fontWeight: '900',
+    textAlign: 'center'
   },
   subtitle: {
-    color: colors.muted,
-    fontSize: 16
+    color: colors.backgroundAlt,
+    fontSize: 14,
+    lineHeight: 20,
+    textAlign: 'center'
   },
   form: {
-    gap: 16
+    padding: 18,
+    borderRadius: 22,
+    backgroundColor: colors.surface,
+    gap: 16,
+    shadowColor: colors.shadow,
+    shadowOffset: { width: 0, height: 12 },
+    shadowOpacity: 0.08,
+    shadowRadius: 20,
+    elevation: 2
   }
 });
 

@@ -8,8 +8,10 @@ const Screen = ({ children, scroll = true }) => {
   return (
     <SafeAreaView style={styles.safeArea}>
       <Wrapper
-        contentContainerStyle={scroll ? styles.content : undefined}
-        style={!scroll ? styles.content : undefined}
+        contentContainerStyle={scroll ? styles.scrollContent : undefined}
+        keyboardShouldPersistTaps={scroll ? 'handled' : undefined}
+        showsVerticalScrollIndicator={false}
+        style={!scroll ? styles.viewContent : undefined}
       >
         {children}
       </Wrapper>
@@ -22,11 +24,19 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: colors.background
   },
-  content: {
-    flex: 1,
+  scrollContent: {
     flexGrow: 1,
-    padding: 20,
-    gap: 16
+    paddingHorizontal: 20,
+    paddingTop: 18,
+    paddingBottom: 32,
+    gap: 20
+  },
+  viewContent: {
+    flex: 1,
+    paddingHorizontal: 20,
+    paddingTop: 18,
+    paddingBottom: 28,
+    gap: 20
   }
 });
 

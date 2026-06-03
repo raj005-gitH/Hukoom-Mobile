@@ -41,9 +41,12 @@ const RegisterScreen = ({ navigation }) => {
   return (
     <Screen>
       <View style={styles.header}>
+        <View style={styles.logoMark}>
+          <Text style={styles.logoText}>H</Text>
+        </View>
         <Text style={styles.title}>Create account</Text>
         <Text style={styles.subtitle}>
-          Start as a user, then become a hero anytime.
+          Join Hukoom to book trusted services and manage every request in one place.
         </Text>
       </View>
 
@@ -85,21 +88,52 @@ const RegisterScreen = ({ navigation }) => {
 
 const styles = StyleSheet.create({
   header: {
-    marginTop: 20,
-    gap: 8,
+    marginTop: 16,
+    padding: 22,
+    borderRadius: 24,
+    backgroundColor: colors.navy,
+    gap: 10,
+    shadowColor: colors.shadow,
+    shadowOffset: { width: 0, height: 14 },
+    shadowOpacity: 0.16,
+    shadowRadius: 24,
+    elevation: 4,
+  },
+  logoMark: {
+    width: 44,
+    height: 44,
+    borderRadius: 15,
+    alignItems: "center",
+    justifyContent: "center",
+    backgroundColor: colors.surface,
+  },
+  logoText: {
+    color: colors.primary,
+    fontSize: 21,
+    fontWeight: "900",
   },
   title: {
-    color: colors.text,
+    color: colors.surface,
     fontSize: 30,
-    fontWeight: "800",
+    lineHeight: 36,
+    fontWeight: "900",
   },
   subtitle: {
-    color: colors.muted,
-    fontSize: 16,
+    color: colors.backgroundAlt,
+    fontSize: 15,
+    lineHeight: 22,
   },
   form: {
-    marginTop: 18,
+    marginTop: 0,
+    padding: 18,
+    borderRadius: 22,
+    backgroundColor: colors.surface,
     gap: 16,
+    shadowColor: colors.shadow,
+    shadowOffset: { width: 0, height: 12 },
+    shadowOpacity: 0.08,
+    shadowRadius: 20,
+    elevation: 2,
   },
 });
 

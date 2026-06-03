@@ -28,17 +28,22 @@ const Button = ({ title, onPress, loading, disabled, variant = 'primary' }) => {
 
 const styles = StyleSheet.create({
   button: {
-    minHeight: 50,
-    borderRadius: 8,
+    minHeight: 54,
+    borderRadius: 14,
     alignItems: 'center',
     justifyContent: 'center',
-    paddingHorizontal: 16
+    paddingHorizontal: 18,
+    shadowColor: colors.shadow,
+    shadowOffset: { width: 0, height: 8 },
+    shadowOpacity: 0.08,
+    shadowRadius: 14,
+    elevation: 2
   },
   primary: {
     backgroundColor: colors.primary
   },
   secondary: {
-    backgroundColor: colors.surface,
+    backgroundColor: colors.primaryLight,
     borderColor: colors.border,
     borderWidth: 1
   },
@@ -51,7 +56,7 @@ const styles = StyleSheet.create({
   text: {
     color: colors.surface,
     fontSize: 16,
-    fontWeight: '700'
+    fontWeight: '800'
   },
   secondaryText: {
     color: colors.primary
